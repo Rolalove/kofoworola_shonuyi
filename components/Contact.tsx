@@ -92,19 +92,25 @@ export default function Contact() {
                 </span>
                 <div className="flex items-center gap-6">
                   <a
-                    href="#"
+                    href="https://www.linkedin.com/in/kofoworola-shonuyi-647835220/"
+                    target="_blank"
+                    rel="noopener noreferrer"
                     className="text-zinc-400 text-[14px] font-(family-name:--font-space-grotesk) hover:text-white transition-colors"
                   >
                     LinkedIn
                   </a>
                   <a
-                    href="#"
+                    href="https://github.com/Rolalove/"
+                    target="_blank"
+                    rel="noopener noreferrer"
                     className="text-zinc-400 text-[14px] font-(family-name:--font-space-grotesk) hover:text-white transition-colors"
                   >
                     GitHub
                   </a>
                   <a
-                    href="#"
+                    href="https://x.com/rola_dev"
+                    target="_blank"
+                    rel="noopener noreferrer"
                     className="text-zinc-400 text-[14px] font-(family-name:--font-space-grotesk) hover:text-white transition-colors"
                   >
                     X
