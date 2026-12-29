@@ -5,6 +5,7 @@ import {
   DM_Mono,
   Space_Grotesk,
 } from "next/font/google";
+import { Analytics } from "@vercel/analytics/next";
 import "./globals.css";
 
 const playfair = Playfair_Display({
@@ -80,6 +81,7 @@ export default function RootLayout({
     >
       <body className="min-h-full flex flex-col bg-black text-zinc-100 font-sans selection:bg-accent/20 selection:text-accent">
         {children}
+        <Analytics />
       </body>
     </html>
   );
